@@ -92,7 +92,6 @@ final class ErrorHandler
     {
         if (null === $this->cli) {
             $this->setCli(\PHP_SAPI === 'cli');
-            \assert(null !== $this->cli);
         }
 
         return $this->cli;
@@ -115,7 +114,6 @@ final class ErrorHandler
             }
 
             $this->setTerminalWidth($width);
-            \assert(null !== $this->terminalWidth);
         }
 
         return $this->terminalWidth;
@@ -152,7 +150,6 @@ final class ErrorHandler
     {
         if (null === $this->logErrors) {
             $this->setLogErrors(! \interface_exists(Test::class));
-            \assert(null !== $this->logErrors);
         }
 
         return $this->logErrors;
@@ -177,7 +174,6 @@ final class ErrorHandler
     {
         if (null === $this->displayErrors) {
             $this->setDisplayErrors((bool) \ini_get('display_errors'));
-            \assert(null !== $this->displayErrors);
         }
 
         return $this->displayErrors;
